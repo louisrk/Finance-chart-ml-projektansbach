@@ -1,0 +1,123 @@
+# Finance Chart Detection
+
+Ein Machine-Learning-Projekt zur **Erkennung und Klassifikation von Finanzchart-Mustern** basierend auf historischen Marktdaten.
+
+Das Projekt kombiniert verschiedene Ansätze wie:
+
+* Bildbasierte Modelle (z. B. CNN / EfficientNet)
+* Zeitreihenmodelle (LSTM)
+* Experimentelle Feature-Transformationen und Datenaufbereitung
+
+---
+
+## Features
+
+* Automatische **Datengenerierung** aus APIs (z. B. Binance, Yahoo Finance)
+* **Vorverarbeitung & Normalisierung** von Finanzdaten
+* Training von:
+
+  * CNN-Modellen (EfficientNet)
+  * LSTM-Modellen für Zeitreihen
+* Unterstützung für:
+
+  * Klassifikation (UP / DOWN / NEUTRAL)
+  * Multi-Dataset Training
+* Experimentelle Ansätze:
+
+  * Spektrogramm-basierte Features
+  * Supervised Learning Tests
+  * Datenaugmentation & Transformation
+
+---
+
+## Projektstruktur
+
+```
+Finance-chart-detection-start/
+│
+├── Datengenerierung/        # Daten aus APIs generieren
+├── Datenvorbereitung/       # Datensätze erstellen & preprocessen
+│   ├── train/ val/ test/
+│   └── Tools: resize, split, balancing
+│
+├── EfficientNetV2B0/        # CNN Modell
+│   └── train.py
+│
+├── #evaluate_models/        # Modellbewertung
+│   └── evaluate.py
+│
+├── LSTMOn.py                # LSTM Modell
+├── testdata.py              # Testskripte
+│
+├── Versuche und Ideen/      # Experimentelle Ansätze
+│   ├── LSTM/
+│   ├── Spektogramm/
+│   └── CSV-Daten
+│
+└── #Vorbereitung und Versuche/
+    ├── mini_dataset/
+    ├── test_dataset/
+    ├── Supervised Learning/
+    └── transform_normierung/
+```
+
+
+---
+
+
+## Experimente
+
+Im Ordner **"Versuche und Ideen"** findest du:
+
+* alternative LSTM-Ansätze
+* Spektrogramm-basierte Features
+* CSV-basierte Trainingsdaten
+
+---
+
+## Datensätze
+
+Das Projekt nutzt verschiedene Datensätze:
+
+* Finanz-Zeitreihen (OHLCV)
+* Bildbasierte Chart-Daten
+* Klassifizierte Labels:
+
+---
+
+##  Hinweise
+
+* Große Datensätze sind ggf. **nicht im Repository enthalten**
+* API-Keys sollten über `.env` verwaltet werden
+* Modelle benötigen ggf. **GPU für effizientes Training**
+
+
+```
+.env
+*.csv (falls sensibel)
+API Keys
+Model Checkpoints (optional)
+```
+
+---
+
+## Ziel des Projekts
+
+Ziel ist es, Modelle zu entwickeln, die:
+
+* Marktbewegungen vorhersagen
+* Chartmuster erkennen
+* Trading-Entscheidungen unterstützen
+
+---
+
+
+## Autor
+
+Projekt im Bereich:
+
+* Machine Learning
+* Finanzdatenanalyse
+* Algorithmic Trading
+
+

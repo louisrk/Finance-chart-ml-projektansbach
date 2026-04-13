@@ -1,123 +1,46 @@
 # Finance Chart Detection
 
-Ein Machine-Learning-Projekt zur **Erkennung und Klassifikation von Finanzchart-Mustern** basierend auf historischen Marktdaten.
+Dieses Repository enthält verschiedene Versuche und Herangehensweisen für mein Zweitjahresprojekt an der Hochschule Ansbach.
 
-Das Projekt kombiniert verschiedene Ansätze wie:
+Es ist keine fertige, geordnete Lösung, sondern eine Sammlung unterschiedlicher Experimente. Die einzelnen Ordner und Skripte sind eher als Arbeitsproben zu verstehen, die im Rahmen des Projekts sinnvoll erschienen.
 
-* Bildbasierte Modelle (z. B. CNN / EfficientNet)
-* Zeitreihenmodelle (LSTM)
-* Experimentelle Feature-Transformationen und Datenaufbereitung
+Das Ganze ist nicht besonders formal strukturiert – es dokumentiert verschiedene Ideen und Ansätze, die ich ausprobiert habe.
 
 ---
 
-## Features
+## Inhalt
 
-* Automatische **Datengenerierung** aus APIs (z. B. Binance, Yahoo Finance)
-* **Vorverarbeitung & Normalisierung** von Finanzdaten
-* Training von:
-
-  * CNN-Modellen (EfficientNet)
-  * LSTM-Modellen für Zeitreihen
-* Unterstützung für:
-
-  * Klassifikation (UP / DOWN / NEUTRAL)
-  * Multi-Dataset Training
-* Experimentelle Ansätze:
-
-  * Spektrogramm-basierte Features
-  * Supervised Learning Tests
-  * Datenaugmentation & Transformation
+* unterschiedliche Ansätze zur Datengenerierung
+* Vorverarbeitung und Normalisierung von Finanzdaten
+* verschiedene Modellversuche mit CNNs und LSTMs
+* experimentelle Ideen aus der Datenvorbereitung und Feature-Transformation
+* Sammlungen von Tests und Explorationsskripten
 
 ---
 
-## Projektstruktur
+## Hinweis
 
-```
-Finance-chart-detection-start/
-│
-├── Datengenerierung/        # Daten aus APIs generieren
-├── Datenvorbereitung/       # Datensätze erstellen & preprocessen
-│   ├── train/ val/ test/
-│   └── Tools: resize, split, balancing
-│
-├── EfficientNetV2B0/        # CNN Modell
-│   └── train.py
-│
-├── #evaluate_models/        # Modellbewertung
-│   └── evaluate.py
-│
-├── LSTMOn.py                # LSTM Modell
-├── testdata.py              # Testskripte
-│
-├── Versuche und Ideen/      # Experimentelle Ansätze
-│   ├── LSTM/
-│   ├── Spektogramm/
-│   └── CSV-Daten
-│
-└── #Vorbereitung und Versuche/
-    ├── mini_dataset/
-    ├── test_dataset/
-    ├── Supervised Learning/
-    └── transform_normierung/
-```
+Dieses Repository ist kein fertiges Produkt. Es zeigt den Entwicklungsprozess und die verschiedenen Versuchsansätze, die ich im Projekt verwendet habe.
 
+Es wurde im Rahmen eines Hochschulprojekts erstellt und dient vor allem als Dokumentation der Arbeitsschritte und Ideen.
 
 ---
 
+## Struktur
 
-## Experimente
+Die Ordner sind nicht nach einem festen Konzept sortiert, sondern geben einen Überblick über verschiedene Arbeitsbereiche und Experimente.
 
-Im Ordner **"Versuche und Ideen"** findest du:
-
-* alternative LSTM-Ansätze
-* Spektrogramm-basierte Features
-* CSV-basierte Trainingsdaten
-
----
-
-## Datensätze
-
-Das Projekt nutzt verschiedene Datensätze:
-
-* Finanz-Zeitreihen (OHLCV)
-* Bildbasierte Chart-Daten
-* Klassifizierte Labels:
+* `Datengenerierung/`
+* `Datenvorbereitung/`
+* `EfficientNetV2B0/`
+* `#evaluate_models/`
+* `Versuche und Ideen/`
+* `#Vorbereitung und Versuche/`
 
 ---
 
-##  Hinweise
+## Zweck
 
-* Große Datensätze sind ggf. **nicht im Repository enthalten**
-* API-Keys sollten über `.env` verwaltet werden
-* Modelle benötigen ggf. **GPU für effizientes Training**
+Das Repo dokumentiert meine Versuche im Kontext der Finanzchart-Erkennung und zeigt verschiedene Wege, die ich im Projekt eingeschlagen habe.
 
-
-```
-.env
-*.csv (falls sensibel)
-API Keys
-Model Checkpoints (optional)
-```
-
----
-
-## Ziel des Projekts
-
-Ziel ist es, Modelle zu entwickeln, die:
-
-* Marktbewegungen vorhersagen
-* Chartmuster erkennen
-* Trading-Entscheidungen unterstützen
-
----
-
-
-## Autor
-
-Projekt im Bereich:
-
-* Machine Learning
-* Finanzdatenanalyse
-* Algorithmic Trading
-
-
+Es ist eher eine Arbeitsmappe als ein finales Produkt.
